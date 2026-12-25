@@ -1,0 +1,7 @@
+1024 n=7 alpha<=3 status=2 time=0.0 msg=The problem is infeasible. (HiGHS Status 8: model_status is 
+1024 n=8 alpha<=3 status=2 time=0.0 msg=The problem is infeasible. (HiGHS Status 8: model_status is 
+1024 n=9 alpha<=3 status=2 time=0.1 msg=The problem is infeasible. (HiGHS Status 8: model_status is 
+1024 n=9 alpha<=4 status=0 time=0.0 msg=Optimization terminated successfully. (HiGHS Status 7: Optim
+ edges 12 [(0, 1, 7), (0, 2, 4), (0, 3, 5), (0, 6, 8), (1, 2, 3), (1, 4, 6), (1, 5, 8), (2, 5, 6), (2, 7, 8), (3, 4, 8), (3, 6, 7), (4, 5, 7)]
+1024 n=10 alpha<=4 status=2 time=7.9 msg=The problem is infeasible. (HiGHS Status 8: model_status is 
+1024 n=11 alpha<=4 status=2 time=10.8 msg=The problem is infeasible. (HiGHS Status 8: model_status is 

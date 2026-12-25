@@ -1,0 +1,9 @@
+n10_alpha5 alpha = 5
+n9_alpha4 alpha = 4
+fano7 alpha = 4
+sts13 alpha = 6
+sts15 alpha = 6
+negative control nonlinear: rejected
+negative control wrong alpha: rejected
+negative control vertex out of range: rejected
+ALL CHECKS PASS
